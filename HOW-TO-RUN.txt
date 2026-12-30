@@ -1,0 +1,49 @@
+GRAVE SHIFT - first person zombie survival
+
+JUST PLAY
+  EBOOT.PBP in this folder is ready to play. Open it in PPSSPP on Windows.
+
+ON A PS VITA (Adrenaline) OR A MODDED PSP
+  Copy EBOOT.PBP to PSP/GAME/GraveShift/EBOOT.PBP
+  (on the Vita: ux0:pspemu/PSP/GAME/GraveShift/EBOOT.PBP)
+
+BUILD IT YOURSELF (Ubuntu terminal)
+  cd ~/PSPProjects/graveshift
+  make clean && make && mkdir -p /mnt/c/PSPTest/GraveShift && cp EBOOT.PBP /mnt/c/PSPTest/GraveShift/
+
+FOR THE HOMEBREW HUB (Ubuntu terminal)
+  mkdir -p /mnt/c/PSPTest/Hub/GAMES/GraveShift && cp EBOOT.PBP /mnt/c/PSPTest/Hub/GAMES/GraveShift/
+
+CONTROLS (in brackets: normal PPSSPP keys)
+  Stick (I J K L)            walk, push forward to run
+  SQUARE / CIRCLE (A / X)    look left / right
+  TRIANGLE / X (S / Z)       look up / down
+  R (W)                      shoot
+  L (Q)                      aim, snaps to a zombie
+  D-pad left                 reload
+  D-pad right                knife
+  D-pad up                   change weapon
+  D-pad down                 use, buy, hold to repair a window
+  SELECT (V)                 throw a grenade
+  START (Space)              pause
+  Options > Controls has a second layout: D-pad walks, stick looks.
+
+HOW IT WORKS
+  Zombies tear boards off the windows and climb in. Every round there are more.
+  Hits, kills and repairs give points. Buy guns from the wall, and open doors.
+  Find the generator: it turns on the lights, the tonics and the overcharger.
+  Every 5th round is special.
+
+FILES
+  main.c      start, rounds, menus, saving
+  gfx.c       drawing, camera, text
+  world.c     the building, its light, blood and smoke
+  zombie.c    the zombies
+  player.c    walking, shooting, your hands and guns
+  shop.c      everything you can buy
+  hud.c       points, ammo, menu screens
+  sound.c     mixes the sounds
+  game.h      what the files share
+  data.S      puts assets.bin into the game
+  assets.bin, assets.h   all pictures, models and sounds
+  graveshift.sav is made by the game: options and best round

@@ -1,0 +1,149 @@
+GRAVE SHIFT - CREDITS
+
+Game code, building, animations, menus, logo and signs: made for this game.
+
+Everything below is CC0 (free for everybody, also to share). Thank you to:
+
+POLY HAVEN (polyhaven.com) - textures, furniture, some weapons
+  Ammo Box - DanKit
+    https://polyhaven.com/a/ammo_box
+  Bark Brown 02 - Rob Tuytel
+    https://polyhaven.com/a/bark_brown_02
+  Barrel Stove - MP
+    https://polyhaven.com/a/barrel_stove
+  Barrel_01 - Jorge Camacho
+    https://polyhaven.com/a/Barrel_01
+  Brick Wall 006 - Jan Burghardt
+    https://polyhaven.com/a/brick_wall_006
+  Concrete Floor Damaged 01 - Rob Tuytel
+    https://polyhaven.com/a/concrete_floor_damaged_01
+  Cotton Jersey - Rico Cilliers, colormass
+    https://polyhaven.com/a/cotton_jersey
+  Damaged Plaster - Amal Kumar
+    https://polyhaven.com/a/damaged_plaster
+  Denim Fabric 06 - Greg Zaal, Rico Cilliers
+    https://polyhaven.com/a/denim_fabric_06
+  Drawer Cabinet - Ulan Cabanilla
+    https://polyhaven.com/a/drawer_cabinet
+  Forest Leaves 02 - Rob Tuytel
+    https://polyhaven.com/a/forest_leaves_02
+  Hanging Industrial Lamp - Kuutti Siitonen
+    https://polyhaven.com/a/hanging_industrial_lamp
+  Machete - Ulan Cabanilla
+    https://polyhaven.com/a/machete
+  Medical Box - Ulan Cabanilla
+    https://polyhaven.com/a/medical_box
+  Metal Office Desk - Ulan Cabanilla
+    https://polyhaven.com/a/metal_office_desk
+  Metal Plate - Rob Tuytel
+    https://polyhaven.com/a/metal_plate
+  Metal Toolbox - Mateusz Sadek
+    https://polyhaven.com/a/metal_toolbox
+  Old Bed Frame - Luca B
+    https://polyhaven.com/a/old_bed_frame
+  Old Military Crate - Jack Mava
+    https://polyhaven.com/a/old_military_crate
+  Old Wood Floor - Guillaume Monsergent
+    https://polyhaven.com/a/old_wood_floor
+  Painted Concrete - Dario Barresi, Dimitrios Savva
+    https://polyhaven.com/a/painted_concrete
+  Plaster Brick 01 - Rob Tuytel
+    https://polyhaven.com/a/plaster_brick_01
+  Portable Generator - James Ray Cock
+    https://polyhaven.com/a/portable_generator
+  Rusty Metal 02 - Rob Tuytel
+    https://polyhaven.com/a/rusty_metal_02
+  Rusty Metal 04 - Amal Kumar
+    https://polyhaven.com/a/rusty_metal_04
+  Service Pistol - Mateusz Sadek
+    https://polyhaven.com/a/service_pistol
+  Shelf 01 - Gabriel Radić
+    https://polyhaven.com/a/Shelf_01
+  Vintage Oil Lamp - Monsta3D
+    https://polyhaven.com/a/vintage_oil_lamp
+  Vintage Radio Transceiver - Mateusz Sadek
+    https://polyhaven.com/a/vintage_radio_transceiver
+  Weathered Brown Planks - Dimitrios Savva, Rico Cilliers
+    https://polyhaven.com/a/weathered_brown_planks
+  Weathered Plank Siding - Dimitrios Savva
+    https://polyhaven.com/a/weathered_plank_siding
+  Weathered Planks - Dario Barresi, Dimitrios Savva
+    https://polyhaven.com/a/weathered_planks
+  Wood Floor Worn - Dimitrios Savva
+    https://polyhaven.com/a/wood_floor_worn
+  Wood Table Worn - Dimitrios Savva, Rico Cilliers
+    https://polyhaven.com/a/wood_table_worn
+  Wooden Crate 01 - James Ray Cock
+    https://polyhaven.com/a/wooden_crate_01
+  Wooden Crate 02 - James Ray Cock, Jurita Burger
+    https://polyhaven.com/a/wooden_crate_02
+  Worn Planks - Dimitrios Savva
+    https://polyhaven.com/a/worn_planks
+
+OPENGAMEART (opengameart.org) - zombies, guns, hands, sounds
+  100 CC0 metal and wood SFX - rubberduck
+    https://opengameart.org/content/100-cc0-metal-and-wood-sfx
+  35 wooden cracks/hits/destructions - qubodup
+    https://opengameart.org/content/35-wooden-crackshitsdestructions
+  Ambient horror - techiew
+    https://opengameart.org/content/ambient-horror
+  Bolt action Rifle: Lee Enfield - Lucian Pavel
+    https://opengameart.org/content/bolt-action-rifle-lee-enfield
+  Chunky Explosion - Joth
+    https://opengameart.org/content/chunky-explosion
+  Coin Drop - Vinrax
+    https://opengameart.org/content/coin-drop
+  Dark Ambiences - Ogrebane
+    https://opengameart.org/content/dark-ambiences
+  Double Barrel Shotgun - Jean PFP
+    https://opengameart.org/content/double-barrel-shotgun
+  Fleshy Bone Break/Snap SFX - Zane Little Music
+    https://opengameart.org/content/fleshy-bone-breaksnap-sfx
+  Gun Reload Sound Effects - BMacZero
+    https://opengameart.org/content/gun-reload-sound-effects
+  Gun reload sounds - SpringySpringo
+    https://opengameart.org/content/gun-reload-sounds
+  Gunshot Sounds - Tabasco
+    https://opengameart.org/content/gunshot-sounds
+  Gunshots - kurt
+    https://opengameart.org/content/gunshots
+  Handgun Reload Sound Effect - zer0_sol
+    https://opengameart.org/content/handgun-reload-sound-effect
+  Hazmat zombie - sandsound
+    https://opengameart.org/content/hazmat-zombie
+  Heartbeat sounds - bart
+    https://opengameart.org/content/heartbeat-sounds
+  Hit sounds - pauliuw
+    https://opengameart.org/content/hit-sounds
+  Hunting Rifle - Lucian Pavel
+    https://opengameart.org/content/hunting-rifle
+  M4A1 Assault Rifle - nisu
+    https://opengameart.org/content/m4a1-assault-rifle
+  Male City Zombie, Ready for use in Game Engines. - Rikindle3D
+    https://opengameart.org/content/male-city-zombie-ready-for-use-in-game-engines
+  Semi-Auto Shotgun with Magazine - crookedmouth
+    https://opengameart.org/content/semi-auto-shotgun-with-magazine
+  Shotgun Reload Sound effects - zer0_sol
+    https://opengameart.org/content/shotgun-reload-sound-effects
+  Sten Smg - ege
+    https://opengameart.org/content/sten-smg
+  Steps in wood floor - mikeask
+    https://opengameart.org/content/steps-in-wood-floor
+  Swish - bamboo stick weapon swhoshes - qubodup
+    https://opengameart.org/content/swish-bamboo-stick-weapon-swhoshes
+  Undead Moans - AntumDeluge
+    https://opengameart.org/content/undead-moans
+  Zombie / Skeleton / Monster Voice Effects - ArcadeParty
+    https://opengameart.org/content/zombie-skeleton-monster-voice-effects
+  Zombie Moans 01 - By EmoPreben - EmoPreben
+    https://opengameart.org/content/zombie-moans-01-by-emopreben
+  Zombies Sound Pack - artisticdude
+    https://opengameart.org/content/zombies-sound-pack
+  fps arms (rigged only) - para
+    https://opengameart.org/content/fps-arms-rigged-only
+
+FONTS (Google Fonts, free to share)
+  Barlow Condensed, Bebas Neue, Rubik Dirt, Rubik Wet Paint, Nosifer - SIL Open Font License
+  Special Elite, Permanent Marker - Apache License 2.0
+
+PSPSDK / PSPDEV - the tools that build it (pspdev.github.io)
